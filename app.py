@@ -179,10 +179,7 @@ timeline = [
 # ====== CONTACT / SOCIALS ======
 socials = {
     "email": "shyamahir7826@gmail.com",
-    "phone": "+91 63539 32972",
     "linkedin": "https://www.linkedin.com/in/ghanshyam-pithiya-7561252b7",
-    # Update this once you have a GitHub:
-    "github": "https://github.com/your-github-username",
 }
 
 
